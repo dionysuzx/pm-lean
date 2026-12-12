@@ -1,0 +1,116 @@
+{
+  "id": "fixture-acde/2026.06.01-900548",
+  "kind": "call",
+  "title": "PM Lean Fixture Live Cycle 548: EIP-7702 wallet impact",
+  "seriesSlug": "fixture-acde",
+  "date": "2026-06-01",
+  "number": 900548,
+  "updatedAt": "2026-12-12T05:46:19.190Z",
+  "dummy": false,
+  "sources": [
+    {
+      "type": "fixture-live",
+      "ref": "pm-lean-fixture-live-cycle-548",
+      "url": "https://github.com/dionysuzx/pm-lean/tree/pm-lean-feed",
+      "metadata": {
+        "cycle": 548,
+        "fixtureLive": true,
+        "replaceWith": "real meeting-capture artifacts emitted into pm-lean-feed or direct forkcast-data records"
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "layer": "derived",
+      "role": "summary",
+      "path": "derived/pm-lean-summary.json",
+      "sha256": "28989e49383a44b953d38dc358c030a678b12466fbcc9986e706ef6d517caeb9",
+      "bytes": 970,
+      "updatedAt": "2026-12-12T05:46:19.190Z",
+      "producedBy": "pm-lean/derive-summary@0.1.0",
+      "from": [
+        "derived/tldr.json",
+        "normalized/agenda.md",
+        "raw/transcript.vtt"
+      ],
+      "provenance": {
+        "source": "pm-lean",
+        "sourceHash": "28989e49383a44b953d38dc358c030a678b12466fbcc9986e706ef6d517caeb9",
+        "generatedAt": "2026-12-12T05:46:19.190Z",
+        "generator": "pm-lean/derive-summary",
+        "generatorVersion": "0.1.0",
+        "provider": "fixture",
+        "model": "deterministic-extractive",
+        "inputHashes": [
+          "13a15509c7bab7f70cf7796e4d25ffb5ab8a1410ad63fb17e0e63f526550eb5e",
+          "3e5d10c3e4315673e3e246466afa08c44d69de2ad4e9f4bce6608abd69fb5d4c",
+          "54eafcc3f3da308f7437fe67203466cbe5d26c947300228bb7b0f8bf85c70660"
+        ]
+      }
+    },
+    {
+      "layer": "derived",
+      "role": "tldr",
+      "path": "derived/tldr.json",
+      "sha256": "54eafcc3f3da308f7437fe67203466cbe5d26c947300228bb7b0f8bf85c70660",
+      "bytes": 547,
+      "updatedAt": "2026-12-12T05:46:18.761Z",
+      "producedBy": "pm-lean/fixture-live@0.1.0",
+      "provenance": {
+        "source": "fixture-live",
+        "sourceHash": "54eafcc3f3da308f7437fe67203466cbe5d26c947300228bb7b0f8bf85c70660",
+        "generatedAt": "2026-12-12T05:46:18.761Z",
+        "generator": "pm-lean/fixture-live",
+        "generatorVersion": "0.1.0",
+        "provider": "fixture",
+        "model": "deterministic",
+        "promptHash": "d622bb5ba375d0558af6cf73be103795b43c1d175401c72034cb51ccf3392cde"
+      },
+      "from": [
+        "raw/transcript.vtt",
+        "normalized/agenda.md"
+      ]
+    },
+    {
+      "layer": "normalized",
+      "role": "agenda",
+      "path": "normalized/agenda.md",
+      "sha256": "3e5d10c3e4315673e3e246466afa08c44d69de2ad4e9f4bce6608abd69fb5d4c",
+      "bytes": 147,
+      "updatedAt": "2026-12-12T05:46:18.761Z",
+      "producedBy": "pm-lean/fixture-live@0.1.0",
+      "provenance": {
+        "source": "fixture-live",
+        "sourceHash": "3e5d10c3e4315673e3e246466afa08c44d69de2ad4e9f4bce6608abd69fb5d4c",
+        "generatedAt": "2026-12-12T05:46:18.761Z",
+        "generator": "pm-lean/fixture-live",
+        "generatorVersion": "0.1.0",
+        "provider": "fixture",
+        "model": "deterministic",
+        "promptHash": "d622bb5ba375d0558af6cf73be103795b43c1d175401c72034cb51ccf3392cde"
+      },
+      "from": [
+        "raw/transcript.vtt"
+      ]
+    },
+    {
+      "layer": "raw",
+      "role": "transcript",
+      "path": "raw/transcript.vtt",
+      "sha256": "13a15509c7bab7f70cf7796e4d25ffb5ab8a1410ad63fb17e0e63f526550eb5e",
+      "bytes": 485,
+      "updatedAt": "2026-12-12T05:46:18.761Z",
+      "producedBy": "pm-lean/fixture-live@0.1.0",
+      "provenance": {
+        "source": "fixture-live",
+        "sourceHash": "13a15509c7bab7f70cf7796e4d25ffb5ab8a1410ad63fb17e0e63f526550eb5e",
+        "generatedAt": "2026-12-12T05:46:18.761Z",
+        "generator": "pm-lean/fixture-live",
+        "generatorVersion": "0.1.0",
+        "provider": "fixture",
+        "model": "deterministic",
+        "promptHash": "d622bb5ba375d0558af6cf73be103795b43c1d175401c72034cb51ccf3392cde"
+      }
+    }
+  ]
+}
