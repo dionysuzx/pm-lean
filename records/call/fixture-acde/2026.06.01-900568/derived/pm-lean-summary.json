@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "recordId": "fixture-acde/2026.06.01-900568",
+  "title": "PM Lean Fixture Live Cycle 568: Glamsterdam BAL status",
+  "summary": "{ \"schemaVersion\": 1, \"source\": \"fixture-live\", \"fixtureLive\": true, \"cycle\": 568, \"topic\": \"Glamsterdam BAL status\", \"eip\": \"EIP-7928\", \"summary\": \"Execution clients need one more cross-client fixture pass before the ne...",
+  "decisions": [
+    "Imported PM TLDR carries decision/action extraction where available."
+  ],
+  "provenance": {
+    "generatedAt": "2026-12-26T05:42:42.865Z",
+    "generator": "pm-lean/derive-summary",
+    "generatorVersion": "0.1.0",
+    "inputArtifactHashes": [
+      "17c3253e4cbd35763248059f100989f0154b2bb2ffa17f0585a3f62f926f5d48",
+      "23c39269272b3a9b10bc101eaa4711821c9fcf2fed85e60728b924637a1006fe",
+      "974044cceb348a6df21fd561f0896bca821e24fadd57cfe12f7bca453d935684",
+      "e254d8c1e9a1aeb5bd6e62195cbe50f98a87104ccb3b86ca1634529cd6d8b177"
+    ],
+    "provider": "fixture",
+    "model": "deterministic-extractive"
+  }
+}
