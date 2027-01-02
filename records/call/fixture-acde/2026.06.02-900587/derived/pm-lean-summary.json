@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "recordId": "fixture-acde/2026.06.02-900587",
+  "title": "PM Lean Fixture Live Cycle 587: EIP-7702 wallet impact",
+  "summary": "{ \"schemaVersion\": 1, \"source\": \"fixture-live\", \"fixtureLive\": true, \"cycle\": 587, \"topic\": \"EIP-7702 wallet impact\", \"eip\": \"EIP-7702\", \"summary\": \"Wallet and account-abstraction teams should review delegation safety te...",
+  "decisions": [
+    "Imported PM TLDR carries decision/action extraction where available."
+  ],
+  "provenance": {
+    "generatedAt": "2027-01-02T18:16:05.685Z",
+    "generator": "pm-lean/derive-summary",
+    "generatorVersion": "0.1.0",
+    "inputArtifactHashes": [
+      "1556d08a144deb40f472d288ebc97fecf64cebcea090ccaec3612079d1b1bbae",
+      "181fad0632f53acfac8fe2711809d670c0ea72c56cc01fff6268bf87e84a618d",
+      "366a7349132727023db2d006a2be00dfc00289d560c2d082e0c93f2c476988c5"
+    ],
+    "provider": "fixture",
+    "model": "deterministic-extractive"
+  }
+}

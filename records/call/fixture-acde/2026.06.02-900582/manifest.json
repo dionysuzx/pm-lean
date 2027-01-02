@@ -1,0 +1,118 @@
+{
+  "id": "fixture-acde/2026.06.02-900582",
+  "kind": "call",
+  "title": "PM Lean Fixture Live Cycle 582: SFI movement watch",
+  "seriesSlug": "fixture-acde",
+  "date": "2026-06-02",
+  "number": 900582,
+  "updatedAt": "2027-01-02T18:16:05.685Z",
+  "dummy": false,
+  "sources": [
+    {
+      "type": "fixture-live",
+      "ref": "pm-lean-fixture-live-cycle-582",
+      "url": "https://github.com/dionysuzx/pm-lean/tree/pm-lean-feed",
+      "metadata": {
+        "cycle": 582,
+        "fixtureLive": true,
+        "replaceWith": "real meeting-capture artifacts emitted into pm-lean-feed or direct forkcast-data records"
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "layer": "derived",
+      "role": "summary",
+      "path": "derived/pm-lean-summary.json",
+      "sha256": "bc588e64218b6a6edec2ddeec0be1b11eb45abd77f04a5111ee6301c59c597f8",
+      "bytes": 1040,
+      "updatedAt": "2027-01-02T18:16:05.685Z",
+      "producedBy": "pm-lean/derive-summary@0.1.0",
+      "from": [
+        "derived/pm-lean-summary.json",
+        "derived/tldr.json",
+        "normalized/agenda.md",
+        "raw/transcript.vtt"
+      ],
+      "provenance": {
+        "source": "pm-lean",
+        "sourceHash": "bc588e64218b6a6edec2ddeec0be1b11eb45abd77f04a5111ee6301c59c597f8",
+        "generatedAt": "2027-01-02T18:16:05.685Z",
+        "generator": "pm-lean/derive-summary",
+        "generatorVersion": "0.1.0",
+        "provider": "fixture",
+        "model": "deterministic-extractive",
+        "inputHashes": [
+          "478628d1f25d6afcf98f13a7dbac06abdc63773ddf37b2042fe5d957039408aa",
+          "98f5e025da5892cbe780f946aaa436a21ab1217a7c05fb079a51774c5eaefaaf",
+          "c3f0b4ebd1e18bcf273df06de58e6123afa2ef33a4d8664ae16f0fa3d28a42a3",
+          "c5d4cbab123ec232f8202fd814f070efdad4a104212f4b95e7af170560031153"
+        ]
+      }
+    },
+    {
+      "layer": "derived",
+      "role": "tldr",
+      "path": "derived/tldr.json",
+      "sha256": "98f5e025da5892cbe780f946aaa436a21ab1217a7c05fb079a51774c5eaefaaf",
+      "bytes": 549,
+      "updatedAt": "2026-12-31T06:04:33.547Z",
+      "producedBy": "pm-lean/fixture-live@0.1.0",
+      "provenance": {
+        "source": "fixture-live",
+        "sourceHash": "98f5e025da5892cbe780f946aaa436a21ab1217a7c05fb079a51774c5eaefaaf",
+        "generatedAt": "2026-12-31T06:04:33.547Z",
+        "generator": "pm-lean/fixture-live",
+        "generatorVersion": "0.1.0",
+        "provider": "fixture",
+        "model": "deterministic",
+        "promptHash": "119a2ad7c8272db19e1a1032763bc7c60892cab3658bb584347d21e1278dd744"
+      },
+      "from": [
+        "raw/transcript.vtt",
+        "normalized/agenda.md"
+      ]
+    },
+    {
+      "layer": "normalized",
+      "role": "agenda",
+      "path": "normalized/agenda.md",
+      "sha256": "c5d4cbab123ec232f8202fd814f070efdad4a104212f4b95e7af170560031153",
+      "bytes": 156,
+      "updatedAt": "2026-12-31T06:04:33.547Z",
+      "producedBy": "pm-lean/fixture-live@0.1.0",
+      "provenance": {
+        "source": "fixture-live",
+        "sourceHash": "c5d4cbab123ec232f8202fd814f070efdad4a104212f4b95e7af170560031153",
+        "generatedAt": "2026-12-31T06:04:33.547Z",
+        "generator": "pm-lean/fixture-live",
+        "generatorVersion": "0.1.0",
+        "provider": "fixture",
+        "model": "deterministic",
+        "promptHash": "119a2ad7c8272db19e1a1032763bc7c60892cab3658bb584347d21e1278dd744"
+      },
+      "from": [
+        "raw/transcript.vtt"
+      ]
+    },
+    {
+      "layer": "raw",
+      "role": "transcript",
+      "path": "raw/transcript.vtt",
+      "sha256": "c3f0b4ebd1e18bcf273df06de58e6123afa2ef33a4d8664ae16f0fa3d28a42a3",
+      "bytes": 487,
+      "updatedAt": "2026-12-31T06:04:33.547Z",
+      "producedBy": "pm-lean/fixture-live@0.1.0",
+      "provenance": {
+        "source": "fixture-live",
+        "sourceHash": "c3f0b4ebd1e18bcf273df06de58e6123afa2ef33a4d8664ae16f0fa3d28a42a3",
+        "generatedAt": "2026-12-31T06:04:33.547Z",
+        "generator": "pm-lean/fixture-live",
+        "generatorVersion": "0.1.0",
+        "provider": "fixture",
+        "model": "deterministic",
+        "promptHash": "119a2ad7c8272db19e1a1032763bc7c60892cab3658bb584347d21e1278dd744"
+      }
+    }
+  ]
+}
